@@ -1,0 +1,8 @@
+def fibonacci_generator(n):        # Define a generator function that will yield 'n' Fibonacci numbers
+    a, b = 0, 1                    # Initialize the first two Fibonacci numbers: 0 and 1
+    for _ in range(n):             # Loop 'n' times to generate the sequence
+        yield a                    # Yield the current Fibonacci number (returns it without ending the function)
+        a, b = b, a + b            # Update values: 'a' becomes 'b', and 'b' becomes the sum of old 'a' and 'b'
+
+# Example: First 10 Fibonacci numbers
+print(list(fibonacci_generator(10)))  # Convert the generator output into a list and print the first 10 numbers
